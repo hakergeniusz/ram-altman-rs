@@ -1,0 +1,17 @@
+/target
+*.tmp
+.env
+.env.*
+secrets.*
+secret.*
+*.key
+*.pem
+*.pub
+.ssh/
+id_*
+node_modules/
+__pycache__/
+dist/
+build/
+*.log
+*.cache

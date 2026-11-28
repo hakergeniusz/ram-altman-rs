@@ -1,0 +1,22 @@
+[package]
+name = "ram-altman"
+version = "0.1.0"
+edition = "2021"
+description = "Rust rewrite of ram-altman: reports idle RAM to the global allocation authorities"
+license = "Unlicense"
+readme = "README.md"
+
+[dependencies]
+
+[[bin]]
+name = "ram-altman"
+path = "src/main.rs"
+
+[lib]
+name = "ram_altman"
+path = "src/lib.rs"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
